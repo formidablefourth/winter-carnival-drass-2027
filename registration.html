@@ -112,7 +112,7 @@
   .field > label .hint{text-transform:none; letter-spacing:0; font-weight:400; color:var(--silver); opacity:.7;}
   .field input, .field select, .field textarea{
     background:rgba(255,255,255,0.05); border:1px solid var(--glass-border); border-radius:12px;
-    padding:13px 15px; color:var(--white); font-family:var(--ff-body); font-size:14.5px;
+    padding:13px 15px; color:var(--white); font-family:var(--ff-body); font-size:16px;
     transition:border-color .25s ease, background .25s ease;
   }
   .field input::placeholder{color:rgba(199,210,224,0.45);}
@@ -186,6 +186,13 @@
   @media (max-width:640px){
     .field-grid{grid-template-columns:1fr;}
     .meta-row{gap:16px;}
+  }
+
+  @media (max-width:360px){
+    header.nav{padding:14px 5vw;}
+    .brand .b1{font-size:13px;}
+    .back-link{font-size:11px; letter-spacing:1px; gap:5px;}
+    .back-link svg{width:14px; height:14px;}
   }
 </style>
 </head>
@@ -338,7 +345,7 @@
 
   // ---------- Form submission ----------
   // Paste your deployed Google Apps Script Web App URL below (see setup guide).
-  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyJfGsGk1k6PhcQi4C6CbaozgoEzN7F4BLmhvKFtzenIGvcgxjasMD8NY8Kz46_HlQ/exec";
+  const SCRIPT_URL = "GOOGLE_SCRIPT_URL_PLACEHOLDER";
 
   const form = document.getElementById('regForm');
   const submitBtn = document.getElementById('submitBtn');
