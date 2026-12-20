@@ -669,11 +669,11 @@
     <h2>Book Your Seats</h2>
     <p class="sub-head">"Be Part of the Winter. Be Part of the Action!"</p>
     <p class="desc">Don't just watch the excitement — be a part of it! Register your interest and join us for six unforgettable days of winter sports and adventure at Winter Carnival Drass 2027.</p>
-    <a href="#" id="registerBtn" class="register-btn" target="_blank" rel="noopener">
+    <a href="registration.html" id="registerBtn" class="register-btn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M12 14l-3 3M12 14l3 3M5 10a7 7 0 0114 0c0 3-2 5-3 7H8c-1-2-3-4-3-7z"/></svg>
       Register Now
     </a>
-    <p class="register-note" id="registerNote">Registration form link to be added — opens in a new tab.</p>
+    <p class="register-note" id="registerNote">Takes you to our secure registration form.</p>
   </div>
 </section>
 
@@ -796,20 +796,6 @@
   if (!reduceMotion) requestAnimationFrame(draw);
   window.addEventListener('resize', () => { resize(); initFlakes(); });
 
-  // ---------- Registration link wiring ----------
-  const GOOGLE_FORM_URL = "https://forms.gle/PqnwXBfo2MFs6XEE9";
-  const registerBtn = document.getElementById('registerBtn');
-  const registerNote = document.getElementById('registerNote');
-  if (GOOGLE_FORM_URL && GOOGLE_FORM_URL.indexOf('PLACEHOLDER') === -1) {
-    registerBtn.href = GOOGLE_FORM_URL;
-    registerNote.style.display = 'none';
-  } else {
-    registerBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      registerNote.textContent = 'Registration link not yet configured — please add the Google Form URL.';
-      registerNote.style.color = '#f0b26b';
-    });
-  }
 })();
 </script>
 </body>
