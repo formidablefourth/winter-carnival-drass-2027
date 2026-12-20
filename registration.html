@@ -103,7 +103,7 @@
   .section-label:not(:first-child){margin-top:34px;}
 
   .field-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
-  .field{display:flex; flex-direction:column; gap:8px;}
+  .field{display:flex; flex-direction:column; gap:8px; min-width:0;}
   .field.full{grid-column:1 / -1;}
   .field > label:not(.file-drop){
     font-size:12.5px; letter-spacing:1px; text-transform:uppercase; font-weight:600; color:var(--ice-300);
@@ -111,6 +111,7 @@
   .field > label .req{color:var(--danger); margin-left:3px;}
   .field > label .hint{text-transform:none; letter-spacing:0; font-weight:400; color:var(--silver); opacity:.7;}
   .field input, .field select, .field textarea{
+    width:100%; max-width:100%; min-width:0;
     background:rgba(255,255,255,0.05); border:1px solid var(--glass-border); border-radius:12px;
     padding:13px 15px; color:var(--white); font-family:var(--ff-body); font-size:16px;
     transition:border-color .25s ease, background .25s ease;
